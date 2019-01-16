@@ -75,5 +75,16 @@ The value will be used in the matchmaking algorithm:
 | updated_at  | datetime  | not null              |
 
 ## responses
+The weight will be used as a multiplier in the matchmaking algorithm:
 
-## looking_for
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+| question_id | integer   | not null, indexed     |
+| answer_id   | integer   | not null, indexed     |
+| weight      | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## looking_for (bonus)
