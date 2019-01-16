@@ -11,6 +11,7 @@
 | session_token   | string    | not null                  |
 | fname           | string    | not null                  |
 | birthday        | date      | not null                  |
+| location        | integer   | not null, 5 chars         |
 | summary         | text      | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
