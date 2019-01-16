@@ -53,7 +53,7 @@ A joins table mapping which users 'heart' (like) whom:
 | updated_at  | datetime  | not null              |
 
 ## questions
-The category will be used in the matchmaking algorithm:
+The category will be used in the matchmaking algorithm (considering making category its own table):
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
