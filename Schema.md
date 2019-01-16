@@ -88,3 +88,13 @@ The weight will be used as a multiplier in the matchmaking algorithm:
 | updated_at  | datetime  | not null              |
 
 ## looking_for (bonus)
+Similar to gender, the user would select a 'looking for' from a checkbox form of options, with a seperate non monogamy toggle:
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| user_id        | integer   | not null, indexed     |
+| looking_for    | string    | not null, indexed     |
+| non_monogomous | boolean   | not null              |
+| created_at     | datetime  | not null              |
+| updated_at     | datetime  | not null              |
