@@ -2,7 +2,7 @@
 
 ## users
 
-| **column name     | data type | details   **                |
+| **column name**     | **data type** | **details   **                |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
@@ -16,6 +16,12 @@
 | updated_at      | datetime  | not null                  |
 
 ## gender
+
+| **column name** | **data type** | **details**                                       |
+|-------------|-----------|-----------------------------------------------|
+| id          | integer   | not null, primary key                         |
+| user_id     | integer   | not null, indexed                             |
+| gender      | string    | not null, check inclusion in array of options |
 
 ## images
 
