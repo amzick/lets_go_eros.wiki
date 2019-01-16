@@ -16,6 +16,7 @@
 | updated_at      | datetime  | not null                  |
 
 ## gender
+To provide greater flexibility it makes sense to implement a gender table and check inclusion at the model level:
 
 | **column name** | **data type** | **details**                                       |
 |-------------|-----------|-----------------------------------------------|
@@ -27,7 +28,6 @@
 
 ## images
 
-
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -38,6 +38,15 @@
 | updated_at  | datetime  | not null                  |
 
 ## hearts
+A joins table mapping which users 'heart' (like) whom:
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| admirer_id  | integer   | not null, indexed     |
+| crush_id    | integer   | not null, indexed     |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 ## questions
 
