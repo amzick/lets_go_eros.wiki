@@ -14,6 +14,8 @@
 | summary         | text      | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+Potential associations: gender, answered_questions, unanswered_questions, images, profile_picture, crushes, admirers, matches
+
 
 ## gender
 To provide greater flexibility it makes sense to implement a gender table and check inclusion at the model level:
@@ -49,6 +51,15 @@ A joins table mapping which users 'heart' (like) whom:
 | updated_at  | datetime  | not null              |
 
 ## questions
+The category will be used in the matchmaking algorithm:
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| question    | text      | not null, indexed, unique |
+| category    | string    | not null, indexed         |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 ## answers
 
