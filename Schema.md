@@ -22,8 +22,20 @@
 | id          | integer   | not null, primary key                         |
 | user_id     | integer   | not null, indexed                             |
 | gender      | string    | not null, check inclusion in array of options |
+| created_at  | datetime  | not null                                      |
+| updated_at  | datetime  | not null                                      |
 
 ## images
+
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, indexed         |
+| src_url     | string    | not null, indexed, unique |
+| primary     | boolean   | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 ## hearts
 
