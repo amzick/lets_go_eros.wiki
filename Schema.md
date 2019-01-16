@@ -14,6 +14,7 @@
 | summary         | text      | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
 Potential associations: gender, answered_questions, unanswered_questions, images, profile_picture, crushes, admirers, matches
 
 
