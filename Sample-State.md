@@ -8,9 +8,9 @@
                 fname: "Erica",
                 birthday: 07 / 14 / 84,
                 location: 10013,
-                gender: F,
+                gender: "F",
                 profile_picture: "url",
-                match_percentage: 62 %
+                match_percentage: 62
             },
             256: {
                 id: 256,
@@ -19,7 +19,7 @@
                 location: 11216,
                 gender: F,
                 profile_picture: "url",
-                match_percentage: "97.3%"
+                match_percentage: 97.3
             },
             .....will likely be a LOT of users data since each page is littered with user icons
         },
