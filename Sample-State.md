@@ -1,5 +1,5 @@
 # Sample State
-```json
+```
 {
     entities: {
         users: {
