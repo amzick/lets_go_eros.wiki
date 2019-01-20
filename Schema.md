@@ -18,6 +18,8 @@
 
 ```
 has_many :answered_questions, :unanswered_questions, :images, :crushes, :admirers, :matches, :messages
+has_many :match_percentages
+```
 
 def profile_picture
   # the image where profile picture is 'true'
@@ -67,16 +69,29 @@ A joins table mapping which users 'heart' (like) whom:
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+##categories
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| category    | text      | not null, indexed, unique |
+```
+has_many :questions
+```
+
 ## questions
-The category will be used in the matchmaking algorithm (considering making category its own table):
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | question    | text      | not null, indexed, unique |
-| category    | string    | not null, indexed         |
+| category_id | integer   | not null, indexed         |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+
+```
+belongs_to :category
+has_many :answers
+```
 
 ## answers
 The value will be used in the matchmaking algorithm:
@@ -89,6 +104,10 @@ The value will be used in the matchmaking algorithm:
 | value       | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+```
+belongs_to :questions
+```
 
 ## responses
 The weight will be used as a multiplier in the matchmaking algorithm:
@@ -104,10 +123,24 @@ The weight will be used as a multiplier in the matchmaking algorithm:
 | updated_at            | datetime  | not null              |
 
 ```
+belongs_to :user
 belongs_to: question, through: answer
 ```
 
-## looking_for (bonus) the user would select a 'looking for' from a checkbox form of options, with a seperate non monogamy toggle:
+## match percentages
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| match_id    | integer   | not null, indexed     |
+| percentage  | integer   | not null, indexed     |
+
+```
+belongs_to :user 
+```
+
+## looking_for (bonus) 
+the user would select a 'looking for' from a checkbox form of options, with a seperate non monogamy toggle:
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
