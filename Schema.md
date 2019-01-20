@@ -5,30 +5,34 @@
 | **column name**     | **data type** | **details   **                |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null                  |
 | fname           | string    | not null                  |
+| gender          | string    | not null                  |
 | birthday        | date      | not null                  |
 | location        | integer   | not null, 5 chars         |
 | summary         | text      | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-Potential associations: gender, answered_questions, unanswered_questions, images, profile_picture, crushes, admirers, matches
+```
+has_many :answered_questions, :unanswered_questions, :images, :crushes, :admirers, :matches, :messages
 
+def profile_picture
+  # the image where profile picture is 'true'
+end
 
-## gender
-To provide greater flexibility it makes sense to implement a gender table and check inclusion at the model level:
+def match_percentage_with(user)
+  # this will be a pretty complicated function that I'm thinking about making a module
+end
 
-| **column name** | **data type** | **details**                                       |
-|-------------|-----------|-----------------------------------------------|
-| id          | integer   | not null, primary key                         |
-| user_id     | integer   | not null, indexed                             |
-| gender      | string    | not null, check inclusion in array of options |
-| created_at  | datetime  | not null                                      |
-| updated_at  | datetime  | not null                                      |
+def traits(category = nil)
+  # this function will return a user's 'score' for a particular category. for example, if a user tends to answer religious questions in a manner that determines they are a religious person, that user's 'religion' score will be higher overall. This will allow us to compare users by questions they haven't necessarily both answered but are in the same category
+  # passing no category argument will return a hash (or array?) mapping each category its score
+end
+```
+
 
 ## images
 
@@ -40,6 +44,17 @@ To provide greater flexibility it makes sense to implement a gender table and ch
 | primary     | boolean   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+
+## messages
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+| sender_id   | integer   | not null, indexed     |
+| body        | text      | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 ## hearts
 A joins table mapping which users 'heart' (like) whom:
@@ -78,18 +93,21 @@ The value will be used in the matchmaking algorithm:
 ## responses
 The weight will be used as a multiplier in the matchmaking algorithm:
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, indexed     |
-| question_id | integer   | not null, indexed     |
-| answer_id   | integer   | not null, indexed     |
-| weight      | integer   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name           | data type | details               |
+|-----------------------|-----------|-----------------------|
+| id                    | integer   | not null, primary key |
+| user_id               | integer   | not null, indexed     |
+| answer_id             | integer   | not null, indexed     |
+| preferred_answer_id   | integer   | not null, indexed     |
+| weight                | integer   | not null              |
+| created_at            | datetime  | not null              |
+| updated_at            | datetime  | not null              |
 
-## looking_for (bonus)
-Similar to gender, the user would select a 'looking for' from a checkbox form of options, with a seperate non monogamy toggle:
+```
+belongs_to: question, through: answer
+```
+
+## looking_for (bonus) the user would select a 'looking for' from a checkbox form of options, with a seperate non monogamy toggle:
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
