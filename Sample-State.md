@@ -24,11 +24,11 @@
             .....will likely be a LOT of users data since each page is littered with user icons
         },
         images: {
-            id: 45245: {
+            45245: {
                 id: 45245,
                 url: "url"
             },
-            id: 9826: {
+            9826: {
                 id: 9826,
                 url: "url"
             },
