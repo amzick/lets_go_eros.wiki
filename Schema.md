@@ -10,14 +10,19 @@
 | session_token   | string    | not null                  |
 | fname           | string    | not null                  |
 | gender          | string    | not null                  |
+| interested_in   | string    | not null                  |
+| looking_for     | string    | not null                  |
+| race            | string    | not null                  |
 | birthday        | date      | not null                  |
+| height_in_inches| integer   | not null                  |
 | location        | integer   | not null, 5 chars         |
 | summary         | text      | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
 ```
-has_many :answered_questions, :unanswered_questions, :images, :crushes, :admirers, :matches, :messages
+validate :age > 18
+has_many :answered_questions, :unanswered_questions, :images, :interested_in, :looking_for, :crushes, :admirers, :matches, :messages
 has_many :match_percentages
 
 def profile_picture
@@ -32,6 +37,10 @@ def traits(category = nil)
   # this function will return a user's 'score' for a particular category. for example, if a user tends to answer religious questions in a manner that determines they are a religious person, that user's 'religion' score will be higher overall. This will allow us to compare users by questions they haven't necessarily both answered but are in the same category
   # passing no category argument will return a hash (or array?) mapping each category its score
 end
+
+def age
+   #calculates age by subtracting birthdate from todays date
+end
 ```
 
 
@@ -45,6 +54,10 @@ end
 | primary     | boolean   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+
+## race / gender / looking for tables?
+
+My instinct is that we will still need tables for these because a user can select multiple races / genders / looking fors.
 
 ## messages
 
