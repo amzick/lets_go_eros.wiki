@@ -133,6 +133,7 @@ belongs_to: question, through: answer
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| user_id     | integer   | not null, primary key |
 | match_id    | integer   | not null, indexed     |
 | percentage  | integer   | not null, indexed     |
 
