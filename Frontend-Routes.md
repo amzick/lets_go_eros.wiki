@@ -13,14 +13,32 @@ App Routes:
   - Splash
 - /login
   - SessionForm
-- /profile
+- /home
   - Matches
-    - MatchItem
+    - ProfileTileComponent
   - QuestionsComponent
-- users/:userId
+    - QuestionItemComponent
+- profile/:userId
   - ProfileComponent
-- /browse
-  - BrowseComponent
+     - ImageComponent
+     - HeartComponent
+     - SummaryComponent
+- profile/:userId/questions
+  - CompareProfileComponent
+      - IssuesComponent
+         - ProfileComparisonComponent
+         - DisputeComponent
+           - AgreeComponent
+           - DisagreeComponent
+           - FindOutComponent
+      - QuestionsComponent
+         - QuestionItemComponent
+         - QuestionItemComponent
+
+- /match
+  - FilterComponent
+  - SearchComponent
+     - ProfileTileComponent
 - /messages
   - MessagesComponent
      - MessageItems
