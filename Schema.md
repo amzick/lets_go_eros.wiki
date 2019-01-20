@@ -69,6 +69,7 @@ A joins table mapping which users 'heart' (like) whom:
 | updated_at  | datetime  | not null              |
 
 ##categories
+
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
