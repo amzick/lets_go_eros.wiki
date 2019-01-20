@@ -19,7 +19,6 @@
 ```
 has_many :answered_questions, :unanswered_questions, :images, :crushes, :admirers, :matches, :messages
 has_many :match_percentages
-```
 
 def profile_picture
   # the image where profile picture is 'true'
