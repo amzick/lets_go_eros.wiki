@@ -6,19 +6,21 @@
             123: {
                 id: 123,
                 fname: "Erica",
-                birthday: 07 / 14 / 84,
+                birthday: [date],
                 location: 10013,
                 gender: "F",
                 profile_picture: "url",
+                imageIds: [45245, 50634...]
                 match_percentage: 62
             },
             256: {
                 id: 256,
                 fname: "Danielle",
-                birthday: 09 / 12 / 89,
+                birthday: [date],
                 location: 11216,
                 gender: F,
                 profile_picture: "url",
+                imageIds: [302,305...]
                 match_percentage: 97.3
             },
             .....will likely be a LOT of users data since each page is littered with user icons
