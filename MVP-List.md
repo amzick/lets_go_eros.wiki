@@ -18,13 +18,13 @@
 
 ## 4. Match percentages based on question answers (01/26/19, 2 days)
 
-- The algorithm will have three parts:
+- The algorithm will have three parts to rate a match on a scale of 0-100, displayed as a percentage:
    * Questions that both users have answered will be weighed at 50% of the total match percentage based on the average 
      differential of the answers.
    * Questions that each user has answered but the other hasn't will create a personality profile for the user (based on 
      the question categories). These categories will be weighed at 30% of the total match percentage.
    * Love language compatibility will account for the final 20% of the total match percentage.
-- Match will be scaled from 0 - 100 and presented as a 'percentage'. 
+- Users can designate questions on a scale of 'importance' that weighs the question more or less heavily in the algorithm. 
 - A user viewing another user's profile will see how many questions they have agreed on, disagreed about, or need more discussion.
 
 ## 5. 'Hearting' and Messaging (01/28/19, 2 days)
