@@ -52,6 +52,7 @@ end
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed     |
+| opened      | boolean   | not null, indexed     |
 | sender_id   | integer   | not null, indexed     |
 | body        | text      | not null              |
 | created_at  | datetime  | not null              |
