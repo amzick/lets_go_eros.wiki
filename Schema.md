@@ -68,12 +68,13 @@ A joins table mapping which users 'heart' (like) whom:
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-##categories
+## categories
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | category    | text      | not null, indexed, unique |
+
 ```
 has_many :questions
 ```
