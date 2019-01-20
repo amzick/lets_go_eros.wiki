@@ -22,13 +22,15 @@
 - User further filter results by tags (age, height, race, looking for)
 - Users can't search by username.
 
-## 5. Messaging (01/29/19, 2 days)
+## 5. Messaging (01/28/19, 1 day)
 
 - Any user can message any other user.
 - Users receive a 'notification' when they are messaged.
+
+**Bonus**: Block users
 **Bonus**: Chat
 
-## 6. Match percentages based on question answers (01/31/19, 2 days)
+## 6. Match percentages based on question answers (01/31/19, 3 days)
 
 - The algorithm will have three parts to rate a match on a scale of 0-100, displayed as a percentage:
    * Questions that both users have answered will be weighed at 50% of the total match percentage based on the average 
