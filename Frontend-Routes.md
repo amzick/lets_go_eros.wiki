@@ -16,8 +16,6 @@ App Routes:
 - /home
   - Matches
     - ProfileTileComponent
-  - QuestionsComponent
-    - QuestionItemComponent
 - profile/:userId
   - ProfileComponent
      - ImageComponent
