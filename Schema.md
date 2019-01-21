@@ -93,6 +93,17 @@ A joins table mapping which users 'heart' (like) whom:
 has_many :questions
 ```
 
+## category_scores
+
+This joins table will keep track of a users category scores (based on question answers) for easy access when calculating match percentages with other users.
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null                  |
+| category_id | integer   | not null                  |
+
+ 
 ## questions
 
 | column name | data type | details                   |
