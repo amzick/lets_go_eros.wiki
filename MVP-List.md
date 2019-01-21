@@ -8,7 +8,7 @@
 - Users have a profile with a profile picture, summary, and other details
 - Users can update profile
 
-## 3. Personality Questions (01/24/19, 1 day)
+## 3. Personality Questions (01/25/19, 1.5 days)
 
 - Users can navigate to a questions page to answer questions at any time and can assign an importance.
 - The questions will be split into categories, for use in the algorithm.
@@ -16,13 +16,13 @@
 - **Bonus**: Users can set question responses to private.that still inform the algorithm but other users can't see the response
 - **Bonus**: Users can 'explain' their answer to a question with a text field.
 
-## 4. Browse and search other users by location and other search criteria (01/27/19, 3 days)
+## 4. Browse and search other users by location and other search criteria (01/27/19, 2 days)
 
 - Default search will return users sorted by match percentage then proximity 
 - User further filter results by tags (age, height, race, looking for)
 - Users can't search by username.
 
-## 5. Messaging (01/28/19, 1 day)
+## 5. Messaging (01/29/19, 1.5 day)
 
 - Any user can message any other user.
 - Users receive a 'notification' when they are messaged.
