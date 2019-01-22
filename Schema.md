@@ -12,7 +12,7 @@
 | birthday        | date      | not null                  |
 | location        | integer   | not null, 5 chars         |
 | summary         | text      |                           |
-| height_in_inches| integer   | not null                  |
+| height_in_inches| integer   |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
