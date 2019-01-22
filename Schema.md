@@ -9,9 +9,6 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null                  |
 | fname           | string    | not null                  |
-| gender          | string    | not null                  |
-| interested_in   | string    | not null                  |
-| looking_for     | string    | not null                  |
 | race            | string    | not null                  |
 | birthday        | date      | not null                  |
 | height_in_inches| integer   | not null                  |
@@ -55,9 +52,25 @@ end
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-## race / gender / looking for tables?
 
-My instinct is that we will still need tables for these because a user can select multiple races / genders / looking fors.
+## gender
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| gender      | text      | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## gender joins table
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null              |
+| gender_id   | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 ## messages
 
@@ -88,6 +101,8 @@ A joins table mapping which users 'heart' (like) whom:
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | category    | text      | not null, indexed, unique |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 ```
 has_many :questions
@@ -102,6 +117,8 @@ This joins table will keep track of a users category scores (based on question a
 | id          | integer   | not null, primary key     |
 | user_id     | integer   | not null                  |
 | category_id | integer   | not null                  |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
  
 ## questions
