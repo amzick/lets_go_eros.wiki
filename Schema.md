@@ -2,18 +2,17 @@
 
 ## users
 
-| **column name**     | **data type** | **details   **                |
+| **column name**     | **data type** | **details **      |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
+| fname           | string    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null                  |
-| fname           | string    | not null                  |
-| race            | string    | not null                  |
 | birthday        | date      | not null                  |
-| height_in_inches| integer   | not null                  |
 | location        | integer   | not null, 5 chars         |
-| summary         | text      | not null                  |
+| summary         | text      |                           |
+| height_in_inches| integer   | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -69,6 +68,25 @@ end
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null              |
 | gender_id   | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## race
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| race        | text      | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## race joins table
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null              |
+| race_id     | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
