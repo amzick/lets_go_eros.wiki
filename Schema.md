@@ -19,7 +19,7 @@
 
 ```
 validate :age > 18
-has_many :answered_questions, :unanswered_questions, :images, :interested_in, :looking_for, :crushes, :admirers, :matches, :messages
+has_many :answered_questions, :unanswered_questions, :images, :genders, :interested_in, :looking_for, :crushes, :admirers, :matches, :messages
 has_many :match_percentages
 
 def profile_picture
