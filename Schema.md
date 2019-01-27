@@ -156,21 +156,6 @@ belongs_to :category
 has_many :answers
 ```
 
-## answers
-The value will be used in the matchmaking algorithm:
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| question_id | integer   | not null, indexed     |
-| answer      | string    | not null              |
-| value       | integer   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-```
-belongs_to :questions
-```
 
 ## responses
 The weight will be used as a multiplier in the matchmaking algorithm:
