@@ -140,11 +140,13 @@ This joins table will keep track of a users category scores (based on question a
 
  
 ## questions
+questions will always be presented as 'strongly disagree' to 'strongly agree'. the inversion boolean allows the values to be mapped in the opposite direction relative to the category. for example, in the 'extroversion' category, the question 'do you prefer to be alone' would be inverted, so that a strong agreement would receive a lower value (compared to say, 'are you the life of the party?', where strong agreement would indicate extroversion)
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | question    | text      | not null, indexed, unique |
+| inversion   | boolean   | not null, default=false   |
 | category_id | integer   | not null, indexed         |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
