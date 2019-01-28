@@ -114,6 +114,8 @@ A joins table mapping which users 'heart' (like) whom:
 | updated_at  | datetime  | not null              |
 
 ## categories
+Questions will be based off of this open source project:
+https://openpsychometrics.org/tests/IPIP-BFFM/
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
