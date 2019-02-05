@@ -95,9 +95,9 @@ end
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null, indexed     |
-| opened      | boolean   | not null, indexed     |
 | sender_id   | integer   | not null, indexed     |
+| receiver_id | integer   | not null, indexed     |
+| unread      | boolean   | not null, indexed     |
 | body        | text      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
